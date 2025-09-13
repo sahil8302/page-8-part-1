@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inconsolata:wght@200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.min-100vh {
+    min-height: 100vh;
+}
+
+.items-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.row {
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+
+.title {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 52px;
+    letter-spacing: -0.4px;
+    text-align: center;
+    color: rgba(30, 14, 98, 1);
+    margin: 0;
+}
+
+table,
+tr,
+th,
+td {
+    padding: 20px;
+    border-spacing: 0;
+}
+
+.capitalise {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    color: rgba(21, 20, 57, 0.4);
+    text-transform: uppercase;
+    text-align: left;
+
+}
+
+.background {
+    background-color: rgba(235, 234, 237, 1);
+}
+
+.Features {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+}
+
+.text-para {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(21, 20, 57, 0.4);
+}
+
+.Free {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+}
+
+.Pro {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: rgba(30, 14, 98, 1);
+}
+
+.table-box {
+    overflow: auto;
+}
+
+.border-radius {
+    border-radius: 5px;
+}
+
+@media (max-width:768px) {
+
+   .table-box{
+    overflow: scroll;
+    width: 50%;
+   }
+}
